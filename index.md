@@ -2,7 +2,7 @@
 
 Notes and learnings. Every `.md` file added to this repo becomes a page below.
 
-{% assign notes = site.html_pages | where_exp: "p", "p.name != 'index.html'" | sort: "name" %}
+{% assign notes = site.html_pages | where_exp: "p", "p.url != '/'" | sort: "title" %}
 {% if notes.size > 0 %}
 ## Notes
 
