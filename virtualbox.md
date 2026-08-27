@@ -120,3 +120,4 @@ VBoxManage modifyvm lab01 --clipboard-mode bidirectional --draganddrop bidirecti
 
 - Create new vm 
 - Stop vm > Edit storage > Control IDE choose iso file
+- Edit Port forwarding > Add new rule > Guest port 22 > Host port 2222
