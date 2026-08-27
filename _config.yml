@@ -1,6 +1,6 @@
 title: Learn by TRI
 description: Notes and learnings by TRI
-theme: jekyll-theme-minimal
+theme: jekyll-theme-cayman
 
 # Turn every plain .md file into a rendered page, no front matter needed
 plugins:
